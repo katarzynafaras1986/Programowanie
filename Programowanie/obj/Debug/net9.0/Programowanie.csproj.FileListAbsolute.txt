@@ -1,0 +1,11 @@
+C:\SzkolenieTechniczne3_2026\Programowanie\Programowanie\bin\Debug\net9.0\Programowanie.deps.json
+C:\SzkolenieTechniczne3_2026\Programowanie\Programowanie\bin\Debug\net9.0\Programowanie.dll
+C:\SzkolenieTechniczne3_2026\Programowanie\Programowanie\bin\Debug\net9.0\Programowanie.pdb
+C:\SzkolenieTechniczne3_2026\Programowanie\Programowanie\obj\Debug\net9.0\Programowanie.GeneratedMSBuildEditorConfig.editorconfig
+C:\SzkolenieTechniczne3_2026\Programowanie\Programowanie\obj\Debug\net9.0\Programowanie.AssemblyInfoInputs.cache
+C:\SzkolenieTechniczne3_2026\Programowanie\Programowanie\obj\Debug\net9.0\Programowanie.AssemblyInfo.cs
+C:\SzkolenieTechniczne3_2026\Programowanie\Programowanie\obj\Debug\net9.0\Programowanie.csproj.CoreCompileInputs.cache
+C:\SzkolenieTechniczne3_2026\Programowanie\Programowanie\obj\Debug\net9.0\Programowanie.dll
+C:\SzkolenieTechniczne3_2026\Programowanie\Programowanie\obj\Debug\net9.0\refint\Programowanie.dll
+C:\SzkolenieTechniczne3_2026\Programowanie\Programowanie\obj\Debug\net9.0\Programowanie.pdb
+C:\SzkolenieTechniczne3_2026\Programowanie\Programowanie\obj\Debug\net9.0\ref\Programowanie.dll
